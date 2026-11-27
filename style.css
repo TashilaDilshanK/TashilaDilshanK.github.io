@@ -186,6 +186,10 @@ html {
     z-index: 2;
 }
 
+#home p {
+    text-align: left !important;
+}
+
 /* === Lamp Light === */
 .lamp {
     width: 45px;
