@@ -81,10 +81,10 @@ html {
 .profile-img {
     position: absolute;
     top: 50%;
-    left: 40%;
+    left: 10%;
     transform: translate(-50%, -50%);
-    width: 110px;
-    height: 110px;
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
 }
 
