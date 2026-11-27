@@ -21,7 +21,7 @@
 
 <body>
     <canvas id="bgCanvas"></canvas>
-    
+
     <div class="content container mt-4">
         <!-- Navbar -->
         <div class="searchBar d-flex align-items-center px-4" data-aos="fade-down">
@@ -30,38 +30,43 @@
                 <img src="resources/images/profiles/Untitled design.png" alt="Profile" class="profile-img">
             </div>
 
-            <!-- Desktop Nav Links (Removed text-dark) -->
+            <!-- Desktop Nav Links -->
             <nav class="nav ms-auto d-none d-md-flex">
                 <a class="nav-link fw-bold" href="#home">Home</a>
                 <a class="nav-link fw-bold" href="#about">About Me</a>
                 <a class="nav-link fw-bold" href="#journey">Journey</a>
+                <a class="nav-link fw-bold" href="#skills">Skills</a>
                 <a class="nav-link fw-bold" href="#projects">Projects</a>
                 <a class="nav-link fw-bold" href="#contact">Contact</a>
             </nav>
 
-            <!-- Mobile Header Text (Changed to text-light) -->
+            <!-- Mobile Header Text -->
             <div class="text-light fw-bold text-center py-2 d-md-none w-100">
                 Welcome
             </div>
 
-            <!-- Hamburger Button (Changed to btn-outline-info for neon theme) -->
+            <!-- Hamburger Button -->
             <button class="btn btn-outline-info ms-auto d-md-none" type="button" data-bs-toggle="offcanvas"
                 data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
                 <i class="fas fa-bars"></i>
             </button>
 
-            <!-- Offcanvas Sidebar (Keep this as it is or style it dark later) -->
-            <div class="offcanvas offcanvas-start bg-dark text-light" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+            <!-- Offcanvas Sidebar -->
+            <div class="offcanvas offcanvas-start bg-dark text-light" tabindex="-1" id="offcanvasMenu"
+                aria-labelledby="offcanvasMenuLabel">
                 <div class="offcanvas-header border-bottom border-secondary">
                     <h5 class="offcanvas-title" id="offcanvasMenuLabel">Menu</h5>
-                    <button type="button" class="btn-close btn-close-white text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    <button type="button" class="btn-close btn-close-white text-reset" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
                 </div>
                 <div class="offcanvas-body">
-                    <nav class="nav flex-column">
-                        <a class="nav-link fw-bold text-light" href="#">Home</a>
-                        <a class="nav-link fw-bold text-light" href="#">About Me</a>
-                        <a class="nav-link fw-bold text-light" href="#">Projects</a>
-                        <a class="nav-link fw-bold text-light" href="#">Contact</a>
+                    <nav class="nav flex-column gap-2">
+                        <a class="nav-link fw-bold text-light" href="#home">Home</a>
+                        <a class="nav-link fw-bold text-light" href="#about">About Me</a>
+                        <a class="nav-link fw-bold text-light" href="#journey">Journey</a>
+                        <a class="nav-link fw-bold text-light" href="#skills">Skills</a>
+                        <a class="nav-link fw-bold text-light" href="#projects">Projects</a>
+                        <a class="nav-link fw-bold text-light" href="#contact">Contact</a>
                     </nav>
                 </div>
             </div>
@@ -79,45 +84,57 @@
                 </p>
                 <div class="d-none d-lg-block">
                     <p class="theem p-0 mt-0">
-                        "Transforming Ideas into Reality through Code: Crafting Seamless Digital Experiences with Passion and Precision."
+                        "Transforming Ideas into Reality through Code: Crafting Seamless Digital Experiences with
+                        Passion and Precision."
                     </p>
-                    <div class="d-flex gap-3 mt-4">
+                    <div class="d-flex align-items-center gap-3 mt-4">
                         <!-- Download CV Button -->
-                            <a href="resources/files/TashilaDilshan.pdf" download class="btn btn-outline-info rounded-pill px-4 me-2" style="font-weight: 600; border-width: 2px; transition: 0.3s;">
-                                <i class="fas fa-download me-2"></i> Download CV
-                            </a>
-                        <a href="https://www.linkedin.com/in/tashila-dilshan-kumara-a2557025b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-btn">
+                        <a href="resources/files/TashilaDilshan.pdf" download
+                            class="btn btn-outline-info rounded-pill px-4 me-2"
+                            style="font-weight: 600; border-width: 2px; transition: 0.3s;">
+                            <i class="fas fa-download me-2"></i> Download CV
+                        </a>
+                        <a href="https://www.linkedin.com/in/tashila-dilshan-kumara-a2557025b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                            target="_blank" rel="noopener noreferrer" class="social-btn">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="https://github.com/TashilaDilshanK" target="_blank" class="social-btn">
+                        <a href="https://github.com/TashilaDilshanK" target="_blank" rel="noopener noreferrer"
+                            class="social-btn">
                             <i class="fab fa-github"></i>
                         </a>
                     </div>
                 </div>
             </div>
 
-            <div class="col-12 col-lg-4 d-flex justify-content-center mt-4 mt-md-0" data-aos="zoom-in" data-aos-delay="200">
+            <div class="col-12 col-lg-4 d-flex justify-content-center mt-4 mt-md-0" data-aos="zoom-in"
+                data-aos-delay="200">
                 <div class="image-container">
                     <div class="glow-background"></div>
-                    <img src="resources/images/profiles/Adobe Express - file.png" class="intro-img img-fluid" alt="Profile Illustration">
+                    <img src="resources/images/profiles/Adobe Express - file.png" class="intro-img img-fluid"
+                        alt="Profile Illustration">
                 </div>
             </div>
-            
-            <div class="d-lg-none text-center mt-4" data-aos="fade-up">
-                <p class="theem p-0 mt-3">
-                    "Transforming Ideas into Reality through Code: Crafting Seamless Digital Experiences with Passion and Precision."
+
+            <!-- Mobile Intro Quote & Buttons -->
+            <div class="col-12 d-lg-none text-center mt-4 px-3" data-aos="fade-up">
+                <p class="theem p-0 mt-3 text-center">
+                    "Transforming Ideas into Reality through Code: Crafting Seamless Digital Experiences with Passion
+                    and Precision."
                 </p>
 
                 <div class="d-flex justify-content-center gap-3 mt-4">
-                    <a href="https://www.linkedin.com/in/tashila-dilshan-kumara-a2557025b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-btn">
+                    <a href="https://www.linkedin.com/in/tashila-dilshan-kumara-a2557025b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                        target="_blank" rel="noopener noreferrer" class="social-btn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="https://github.com/TashilaDilshanK" target="_blank" class="social-btn">
+                    <a href="https://github.com/TashilaDilshanK" target="_blank" rel="noopener noreferrer"
+                        class="social-btn">
                         <i class="fab fa-github"></i>
                     </a>
                 </div>
                 <div class="mt-3">
-                    <a href="resources/files/TashilaDilshan.pdf" download class="btn btn-outline-info rounded-pill px-4" style="font-weight: 600; border-width: 2px; transition: 0.3s;">
+                    <a href="resources/files/TashilaDilshan.pdf" download class="btn btn-outline-info rounded-pill px-4"
+                        style="font-weight: 600; border-width: 2px; transition: 0.3s;">
                         <i class="fas fa-download me-2"></i> Download CV
                     </a>
                 </div>
@@ -126,7 +143,7 @@
 
         <!-- About Me Section -->
         <div class="row d-flex align-items-start intro-section mt-5" data-aos="fade-up" id="about">
-            <div class="col-12 mb-3 d-lg-block d-lg-none">
+            <div class="col-12 mb-3 d-lg-none">
                 <div class="text-center">
                     <h2 class="fw-bold topic">About <span class="highlight">Me</span></h2>
                 </div>
@@ -135,88 +152,83 @@
             <div class="col-12 col-lg-5 d-flex justify-content-center mt-3 mt-lg-0 position-relative">
                 <div class="lamp d-none d-md-block"></div>
                 <div class="light-cone my-1 d-none d-md-block"></div>
-                <img src="resources/images/profiles/Aboutme.png" alt="Profile" class="person-img img-fluid d-none d-md-block">
+                <img src="resources/images/profiles/Aboutme.png" alt="Profile"
+                    class="person-img img-fluid d-none d-md-block">
                 <div class="ground-light d-none d-md-block"></div>
             </div>
 
-            <div class="col-lg-7 mt-4 mt-lg-0 p-3 p-lg-0 text-center text-lg-start">
-                <div class="text-center d-none d-lg-block d-md-p-2 mb-3">
+            <div class="col-12 col-lg-7 mt-4 mt-lg-0 p-3 p-lg-0 text-center text-lg-start">
+                <div class="text-center d-none d-lg-block mb-3">
                     <h2 class="fw-bold topic">About <span class="highlight">Me</span></h2>
                 </div>
                 <div class="col-12 mt-4">
-                    <h1>I AM TASHILA DILSHAN KUMARA FOR <span class="titel">Full Stack Software Engineer</span></h1>
+                    <h1>I AM TASHILA DILSHAN KUMARA — <span class="titel">Full Stack Software Engineer &amp;
+                            Lecturer</span></h1>
                 </div>
-                <div class="col-lg-12 mt-5">
-                    <p class="mt-4">
-                        Hello! I’m <strong>Tashila Dilshan</strong>, a passionate Software Engineering undergraduate driven by creativity and innovation. 
-                        I specialize in developing user-friendly and impactful digital solutions, transforming complex challenges into clean and efficient applications. 
-                        My technical expertise includes <strong>PHP, Java, JavaScript, MySQL, and React</strong>, 
-                        with experience in building both web and mobile applications.
+                <div class="col-lg-12 mt-4">
+                    <p class="mt-4 text-start">
+                        Hello! I’m <strong>Tashila Dilshan</strong>, a Software Engineering graduate,
+                        <strong>Lecturer in Software Engineering</strong> at Java Institute for Advanced Technology, and
+                        <strong>Freelance Full-Stack Developer</strong> driven by creativity and innovation.
+                        I specialize in developing user-friendly, scalable digital solutions across web, mobile, and
+                        desktop platforms using <strong>PHP, Java, JavaScript, MySQL, and React</strong>, while
+                        mentoring
+                        students in core software engineering principles.
                     </p>
+
                     <!-- Learn More Button -->
-                        <button class="btn btn-outline-info" onclick="openModal()">Learn More</button>
+                    <button class="btn btn-outline-info mt-2" onclick="openModal()">Learn More</button>
 
+                    <!-- Learn More Modal -->
+                    <div id="learnMoreModal" class="modal-overlay">
+                        <div class="modal-box text-start">
+                            <span class="close-btn" onclick="closeModal()">&times;</span>
 
-                      <!-- Learn More Modal -->
-                        <div id="learnMoreModal" class="modal-overlay">
-                            <div class="modal-box">
-                                <span class="close-btn" onclick="closeModal()">&times;</span>
+                            <h2>More About Me</h2>
 
-                                <h2>More About Me</h2>
-
-                                <p class="mt-4">
-                                    Hello! I’m <strong>Tashila Dilshan</strong>, a passionate Software Engineering
-                                    undergraduate
-                                    driven by
-                                    creativity and innovation.
-                                    I specialize in developing user-friendly and impactful digital solutions,
-                                    transforming
-                                    complex
-                                    challenges
-                                    into clean and efficient applications.
-                                    My technical expertise includes <strong>PHP, Java, JavaScript, MySQL, and
-                                        React</strong>, with
-                                    experience in
-                                    building both web and mobile applications.
-                                    I’m deeply committed to continuous learning, teamwork, and using technology to
-                                    create
-                                    meaningful
-                                    change in
-                                    the world.
-                                </p>
-                                <p>
-                                    I am a dedicated Software Engineering undergraduate with experience in web,
-                                    mobile, and backend development. I enjoy building real-world solutions and
-                                    continuously improving my skills through hands-on projects.
-                                </p>
-
-                                <p>
-                                    My interests include full-stack development, UI/UX design, cloud computing,
-                                    and exploring new technologies. I strongly believe in teamwork, innovation,
-                                    and writing clean, scalable code.
-                                </p>
-                            </div>
+                            <p class="mt-4 text-start">
+                                Hello! I’m <strong>Tashila Dilshan</strong>, a B.Eng (Hons) Software Engineering
+                                graduate
+                                working as a <strong>Lecturer in Software Engineering</strong> at Java Institute for
+                                Advanced Technology and operating as a <strong>Freelance Full-Stack Software
+                                    Engineer</strong>.
+                            </p>
+                            <p class="text-start">
+                                As a lecturer, I teach Web Programming, Object-Oriented Programming (Java), Database
+                                Management Systems, Android Development, and Software Engineering, while evaluating
+                                student software projects and conducting viva and practical examinations.
+                            </p>
+                            <p class="text-start">
+                                In my freelance development work, I build real-world web, mobile, and desktop systems
+                                using <strong>PHP, Java, JavaScript, React, MySQL, and Firebase</strong>. I’m passionate
+                                about clean architecture, UI/UX design, continuous learning, and creating impactful
+                                software.
+                            </p>
                         </div>
-
+                    </div>
 
                     <!-- Stats -->
-                    <div class="row text-center mt-5 g-3 justify-content-center align-items-center order-3" data-aos="fade-up" data-aos-delay="200">
-                        <div class="col-4">
-                            <div class="rounded-3 p-3 box bg-opacity-10">
+                    <div class="row text-center mt-5 g-3 justify-content-center align-items-stretch order-3"
+                        data-aos="fade-up" data-aos-delay="200">
+                        <div class="col-12 col-sm-4">
+                            <div
+                                class="rounded-3 p-3 box bg-opacity-10 h-100 d-flex flex-column justify-content-center">
                                 <h5 class="fw-bold mb-1">2+</h5>
-                                <h6>Years Experience</h6>
+                                <h6 class="mb-0">Years Experience</h6>
                             </div>
                         </div>
-                        <div class="col-4">
-                            <div class="rounded-3 p-3 box bg-opacity-10">
+                        <div class="col-12 col-sm-4">
+                            <div
+                                class="rounded-3 p-3 box bg-opacity-10 h-100 d-flex flex-column justify-content-center">
                                 <h5 class="fw-bold mb-1">15+</h5>
-                                <h6>Projects Completed</h6>
+                                <h6 class="mb-0">Projects Completed</h6>
                             </div>
                         </div>
-                        <div class="col-4">
-                            <div class="rounded-3 p-3 box bg-opacity-10">
+                        <div class="col-12 col-sm-4">
+                            <div
+                                class="rounded-3 p-3 box bg-opacity-10 h-100 d-flex flex-column justify-content-center">
                                 <h5 class="fw-bold mb-1">10+</h5>
-                                <h6>Happy Clients</h6>
+                                <h6 class="mb-0">Happy Clients</h6>
                             </div>
                         </div>
                     </div>
@@ -224,329 +236,401 @@
             </div>
         </div>
 
-      <!-- Education & Experience  -->
-            <div class="row intro-section mt-5" id="journey">
-                <div class="text-center mb-5" data-aos="fade-up">
-                    <h2 class="fw-bold topic">My <span class="highlight">Journey</span></h2>
-                    <p class="text-secondary">My academic qualifications, professional experience, and continuous learning.</p>
-                </div>
-
-                <!-- Timeline Container -->
-                <div class="col-12 position-relative pt-3 pb-3">
-                    
-                    <!-- Center Neon Line (Visible only on Desktop) -->
-                    <div class="position-absolute top-0 bottom-0 start-50 translate-middle-x d-none d-md-block" style="width: 2px; background: linear-gradient(to bottom, #00e1ff, transparent); z-index: 1;"></div>
-
-                    <!-- 1. Experience: Lecturer (LEFT) -->
-                    <div class="row align-items-center mb-4">
-                        <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
-                            <div class="timeline-content p-4 text-start">
-                                <h5 class="highlight fw-bold mb-1">Trainee Lecturer</h5>
-                                <h6 class="text-light mb-2">Java Institute for Advanced Technology</h6>
-                                <span class="badge bg-secondary bg-opacity-25 text-light mb-3">Experience</span>
-                                <p class="text-secondary small mb-0">Conducted lectures in Web Development, Java OOP, Database Management, and evaluated student viva examinations.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
-                            <div class="timeline-dot-bs"></div>
-                        </div>
-                        <div class="col-md-5 d-none d-md-block"></div>
-                    </div>
-
-                    <!-- 2. Education: Degree (RIGHT) -->
-                    <div class="row align-items-center mb-4">
-                        <div class="col-md-5 d-none d-md-block"></div>
-                        <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
-                            <div class="timeline-dot-bs"></div>
-                        </div>
-                        <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-left">
-                            <div class="timeline-content p-4 text-start">
-                                <h5 class="highlight fw-bold mb-1">B.Eng (Hons) in Software Engineering</h5>
-                                <h6 class="text-light mb-2">IIC University of Technology</h6>
-                                <span class="badge bg-primary bg-opacity-25 text-primary mb-3">2021 - 2025</span>
-                                <p class="text-secondary small mb-0">Graduated with honors, focusing on full-stack software development, modern web architectures, and algorithms.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                   <!-- 3. Higher Diploma (LEFT) -->
-                    <div class="row align-items-center mb-4">
-                        <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
-                            <div class="timeline-content p-4 text-start">
-                                <h5 class="highlight fw-bold mb-1">Level 5 Professional Higher Diploma in Software Engineering</h5>
-                                <h6 class="text-light mb-2">Skills and Education Group Awards (UK)</h6>
-                                <span class="badge bg-info bg-opacity-25 text-info mb-3">Issued: Aug 2026</span>
-                                <p class="text-secondary small mb-2">Advanced studies in software engineering methodologies and complex system design.</p>
-                                
-                                <!-- Verification Info -->
-                                <p class="text-secondary mb-3" style="font-size: 0.75rem;">
-                                    Cert No: <strong class="text-light">22691864-01-8VOS</strong>
-                                </p>
-
-                                <a href="https://verify.skillsandeducationgroup.co.uk/?reference=22691864-01-8VOS" target="_blank" class="btn btn-outline-info btn-sm rounded-pill" style="font-size: 0.8rem;">
-                                    <i class="fas fa-check-circle me-1"></i> Verify Credential
-                                </a>
-                            </div>
-                        </div>
-                        <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
-                            <div class="timeline-dot-bs"></div>
-                        </div>
-                        <div class="col-md-5 d-none d-md-block"></div>
-                    </div>
-
-                    <!-- 4. Diploma (RIGHT) -->
-                    <div class="row align-items-center mb-4">
-                        <div class="col-md-5 d-none d-md-block"></div>
-                        <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
-                            <div class="timeline-dot-bs"></div>
-                        </div>
-                        <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-left">
-                            <div class="timeline-content p-4 text-start">
-                                <h5 class="highlight fw-bold mb-1">Level 4 Professional Diploma in Software Engineering</h5>
-                                <h6 class="text-light mb-2">Skills and Education Group Awards (UK)</h6>
-                                <span class="badge bg-info bg-opacity-25 text-info mb-3">Issued: Sep 2023</span>
-                                <p class="text-secondary small mb-2">Completed comprehensive studies in Information Technology and software programming fundamentals.</p>
-                                
-                                <!-- Verification Info -->
-                                <p class="text-secondary mb-3" style="font-size: 0.75rem;">
-                                    Cert No: <strong class="text-light">07619080-02-HFRK</strong>
-                                </p>
-
-                                <a href="https://verify.skillsandeducationgroup.co.uk/?reference=07619080-02-HFRK" target="_blank" class="btn btn-outline-info btn-sm rounded-pill" style="font-size: 0.8rem;">
-                                    <i class="fas fa-check-circle me-1"></i> Verify Credential
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                  <!-- 5. Python UoM (LEFT) -->
-                    <div class="row align-items-center mb-4">
-                        <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
-                            <div class="timeline-content p-4 text-start">
-                                <h5 class="highlight fw-bold mb-1">Python Programming Course</h5>
-                                <h6 class="text-light mb-2">University of Moratuwa</h6>
-                                <span class="badge bg-success bg-opacity-25 text-success mb-3">Completed</span>
-                                <p class="text-secondary small mb-2">Gained in-depth practical knowledge of Python programming fundamentals and problem-solving.</p>
-                                
-                                <!-- Verification Info -->
-                                <p class="text-secondary mb-3" style="font-size: 0.75rem;">
-                                    Verification Code: <strong class="text-light">d03BDe9af0</strong>
-                                </p>
-                                
-                                <!-- Verify Button -->
-                                <a href="https://open.uom.lk/verify" target="_blank" class="btn btn-outline-success btn-sm rounded-pill" style="font-size: 0.8rem;">
-                                    <i class="fas fa-check-circle me-1"></i> Verify Credential
-                                </a>
-                            </div>
-                        </div>
-                        <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
-                            <div class="timeline-dot-bs"></div>
-                        </div>
-                        <div class="col-md-5 d-none d-md-block"></div>
-                    </div>
-
-                   <!-- 6. AI SLIIT (RIGHT) -->
-                    <div class="row align-items-center mb-4">
-                        <div class="col-md-5 d-none d-md-block"></div>
-                        <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
-                            <div class="timeline-dot-bs"></div>
-                        </div>
-                        <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-left">
-                            <div class="timeline-content p-4 text-start">
-                                <h5 class="highlight fw-bold mb-1">Artificial Intelligence (AI) - Full Track</h5>
-                                <h6 class="text-light mb-2">SLIIT</h6>
-                                
-                                <!-- Stage Badges -->
-                                <div class="mb-3">
-                                    <span class="badge bg-warning bg-opacity-25 text-warning me-1">Stage 1</span>
-                                    <span class="badge bg-warning bg-opacity-25 text-warning me-1">Stage 2</span>
-                                    <span class="badge bg-warning bg-opacity-25 text-warning">Stage 3</span>
-                                </div>
-                                
-                                <p class="text-secondary small mb-3">Completed the comprehensive AI program covering foundational concepts, machine learning algorithms, and advanced deep learning techniques.</p>
-                                
-                                <!-- 3 Certificate Buttons -->
-                                <div class="d-flex flex-wrap gap-2">
-                                    <a href="https://code.sliit.org/certificates/zvy0zz70se" target="_blank" class="btn btn-outline-warning btn-sm rounded-pill" style="font-size: 0.75rem;">
-                                        <i class="fas fa-certificate me-1"></i> Stage 1
-                                    </a>
-                                    <a href="https://code.sliit.org/certificates/j0otsr1qac" target="_blank" class="btn btn-outline-warning btn-sm rounded-pill" style="font-size: 0.75rem;">
-                                        <i class="fas fa-certificate me-1"></i> Stage 2
-                                    </a>
-                                    <a href="https://code.sliit.org/certificates/i4pcauui2e" target="_blank" class="btn btn-outline-warning btn-sm rounded-pill" style="font-size: 0.75rem;">
-                                        <i class="fas fa-certificate me-1"></i> Stage 3
-                                    </a>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
+        <!-- Education & Experience -->
+        <div class="row intro-section mt-5" id="journey">
+            <div class="col-12 text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold topic">My <span class="highlight">Journey</span></h2>
+                <p class="text-secondary text-center">My academic qualifications, lecturing &amp; professional
+                    experience, and continuous learning.</p>
             </div>
+
+            <!-- Timeline Container -->
+            <div class="col-12 position-relative pt-3 pb-3">
+
+                <!-- Center Neon Line (Visible only on Desktop) -->
+                <div class="position-absolute top-0 bottom-0 start-50 translate-middle-x d-none d-md-block"
+                    style="width: 2px; background: linear-gradient(to bottom, #00e1ff, transparent); z-index: 1;"></div>
+
+                <!-- 1. Experience: Lecturer (LEFT) -->
+                <!-- 1. Experience: Lecturer (LEFT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">Lecturer in Software Engineering</h5>
+                            <h6 class="text-light mb-2">Java Institute for Advanced Technology</h6>
+                            <div class="mb-3 d-flex flex-wrap gap-2">
+                                <span class="badge bg-info bg-opacity-25 text-info">July 2024 – Present</span>
+                                <span class="badge bg-secondary bg-opacity-25 text-light">Experience</span>
+                            </div>
+                            <ul class="text-secondary text-start small ps-3 mb-0">
+                                <li class="mb-2">
+                                    Deliver lectures and practical sessions across Software Engineering, OOPC, Web
+                                    Programming, DBMS, Android Development, React Native, 2D Game Development, Robotics,
+                                    OOSAD, Project Management, Software Application Development, and SQA.
+                                </li>
+                                <li class="mb-2">
+                                    Mentor students through full-stack software development projects, emphasizing clean
+                                    architecture and industry-standard coding practices.
+                                </li>
+                                <li>
+                                    Conduct theory, viva, and final practical examinations, supervise research
+                                    assignments, evaluate codebases, and prepare model and final exam papers.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-md-5 d-none d-md-block"></div>
+                </div>
+
+                <!-- 2. Experience: Freelance Full-Stack Software Engineer (RIGHT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-md-5 d-none d-md-block"></div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-left">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">Freelance Full-Stack Software Engineer</h5>
+                            <h6 class="text-light mb-2">Self-Employed / Independent Clients</h6>
+                            <div class="mb-3 d-flex flex-wrap gap-2">
+                                <span class="badge bg-info bg-opacity-25 text-info">Present</span>
+                                <span class="badge bg-secondary bg-opacity-25 text-light">Experience</span>
+                            </div>
+                            <p class="text-secondary text-start small mb-0">
+                                Designing and developing custom web, mobile, and desktop applications (HRM systems,
+                                e-commerce platforms, inventory systems, and interactive web apps) using PHP, Java,
+                                React, JavaScript, and MySQL.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Education: Degree (LEFT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">B.Eng (Hons) in Software Engineering</h5>
+                            <h6 class="text-light mb-2">IIC University of Technology</h6>
+                            <span class="badge bg-primary bg-opacity-25 text-primary mb-3">2021 – 2025</span>
+                            <p class="text-secondary text-start small mb-0">
+                                Graduated with honors, focusing on full-stack software development, modern web
+                                architectures, and algorithms.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-md-5 d-none d-md-block"></div>
+                </div>
+
+                <!-- 4. Higher Diploma (RIGHT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-md-5 d-none d-md-block"></div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-left">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">Level 5 Professional Higher Diploma in Software
+                                Engineering</h5>
+                            <h6 class="text-light mb-2">Skills and Education Group Awards (UK)</h6>
+                            <span class="badge bg-info bg-opacity-25 text-info mb-3">Issued: Aug 2026</span>
+                            <p class="text-secondary text-start small mb-2">
+                                Advanced studies in software engineering methodologies and complex system design.
+                            </p>
+
+                            <!-- Verification Info -->
+                            <p class="text-secondary text-start mb-3" style="font-size: 0.75rem;">
+                                Cert No: <strong class="text-light">22691864-01-8VOS</strong>
+                            </p>
+
+                            <a href="https://verify.skillsandeducationgroup.co.uk/?reference=22691864-01-8VOS"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-info btn-sm rounded-pill" style="font-size: 0.8rem;">
+                                <i class="fas fa-check-circle me-1"></i> Verify Credential
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Diploma (LEFT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">Level 4 Professional Diploma in Software Engineering</h5>
+                            <h6 class="text-light mb-2">Skills and Education Group Awards (UK)</h6>
+                            <span class="badge bg-info bg-opacity-25 text-info mb-3">Issued: Sep 2023</span>
+                            <p class="text-secondary text-start small mb-2">
+                                Completed comprehensive studies in Information Technology and software programming
+                                fundamentals.
+                            </p>
+
+                            <!-- Verification Info -->
+                            <p class="text-secondary text-start mb-3" style="font-size: 0.75rem;">
+                                Cert No: <strong class="text-light">07619080-02-HFRK</strong>
+                            </p>
+
+                            <a href="https://verify.skillsandeducationgroup.co.uk/?reference=07619080-02-HFRK"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-info btn-sm rounded-pill" style="font-size: 0.8rem;">
+                                <i class="fas fa-check-circle me-1"></i> Verify Credential
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-md-5 d-none d-md-block"></div>
+                </div>
+
+                <!-- 6. Python UoM (RIGHT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-md-5 d-none d-md-block"></div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-left">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">Python Programming Course</h5>
+                            <h6 class="text-light mb-2">University of Moratuwa</h6>
+                            <span class="badge bg-success bg-opacity-25 text-success mb-3">Completed</span>
+                            <p class="text-secondary text-start small mb-2">
+                                Gained in-depth practical knowledge of Python programming fundamentals and
+                                problem-solving.
+                            </p>
+
+                            <!-- Verification Info -->
+                            <p class="text-secondary text-start mb-3" style="font-size: 0.75rem;">
+                                Verification Code: <strong class="text-light">d03BDe9af0</strong>
+                            </p>
+
+                            <a href="https://open.uom.lk/verify" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-success btn-sm rounded-pill" style="font-size: 0.8rem;">
+                                <i class="fas fa-check-circle me-1"></i> Verify Credential
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. AI SLIIT (LEFT) -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
+                        <div class="timeline-content p-4 text-start">
+                            <h5 class="highlight fw-bold mb-1">Artificial Intelligence (AI) – Full Track</h5>
+                            <h6 class="text-light mb-2">SLIIT</h6>
+
+                            <!-- Stage Badges -->
+                            <div class="mb-3">
+                                <span class="badge bg-warning bg-opacity-25 text-warning me-1">Stage 1</span>
+                                <span class="badge bg-warning bg-opacity-25 text-warning me-1">Stage 2</span>
+                                <span class="badge bg-warning bg-opacity-25 text-warning">Stage 3</span>
+                            </div>
+
+                            <p class="text-secondary text-start small mb-3">
+                                Completed the comprehensive AI program covering foundational concepts, machine learning
+                                algorithms, and advanced deep learning techniques.
+                            </p>
+
+                            <!-- 3 Certificate Buttons -->
+                            <div class="d-flex flex-wrap gap-2">
+                                <a href="https://code.sliit.org/certificates/zvy0zz70se" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-warning btn-sm rounded-pill"
+                                    style="font-size: 0.75rem;">
+                                    <i class="fas fa-certificate me-1"></i> Stage 1
+                                </a>
+                                <a href="https://code.sliit.org/certificates/j0otsr1qac" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-warning btn-sm rounded-pill"
+                                    style="font-size: 0.75rem;">
+                                    <i class="fas fa-certificate me-1"></i> Stage 2
+                                </a>
+                                <a href="https://code.sliit.org/certificates/i4pcauui2e" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-warning btn-sm rounded-pill"
+                                    style="font-size: 0.75rem;">
+                                    <i class="fas fa-certificate me-1"></i> Stage 3
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-2 d-none d-md-flex justify-content-center" style="z-index: 2;">
+                        <div class="timeline-dot-bs"></div>
+                    </div>
+                    <div class="col-md-5 d-none d-md-block"></div>
+                </div>
+
+            </div>
+        </div>
 
         <!-- ===== Skills Section ===== -->
         <div class="row intro-section mt-5" id="skills">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <h2 class="fw-bold topic">My <span class="highlight">Skills & Technologies</span></h2>
-                <p class="text-secondary d-flex justify-content-center align-items-center">Tools and technologies I use to turn ideas into real-world applications.</p>
+            <div class="col-12 text-center mb-4" data-aos="fade-up">
+                <h2 class="fw-bold topic">My <span class="highlight">Skills &amp; Technologies</span></h2>
+                <p class="text-secondary text-center">Tools and technologies I use to turn ideas into real-world
+                    applications.</p>
             </div>
 
-             <div class="row text-center g-4">
+            <div class="col-12">
+                <div class="row text-center g-4 justify-content-center">
 
                     <!-- Web Core -->
-
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/html.png" alt="HTML5" class="img-fluid skill-icon mb-2">
-                            <h6>HTML5</h6>
-                        </div>
-                    </div>
-
-
-                    <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
-                            <img src="resources/images/objects/css3.png" alt="css3" class="img-fluid skill-icon mb-2">
-                            <h6>css3</h6>
+                            <h6 class="mb-0">HTML5</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
+                            <img src="resources/images/objects/css3.png" alt="CSS3" class="img-fluid skill-icon mb-2">
+                            <h6 class="mb-0">CSS3</h6>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/Bootstrap-img.png" alt="Bootstrap"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Bootstrap</h6>
+                            <h6 class="mb-0">Bootstrap</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/js.png" alt="JavaScript"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>JavaScript</h6>
+                            <h6 class="mb-0">JavaScript</h6>
                         </div>
                     </div>
 
                     <!-- Frontend Frameworks -->
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
-                            <img src="resources/images/objects/React-Logo.png" alt="React-Logo"
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
+                            <img src="resources/images/objects/React-Logo.png" alt="React.js"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>React.js</h6>
+                            <h6 class="mb-0">React.js</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
-                            <img src="resources/images/objects/tailwindcss.png" alt="Tailwind"
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
+                            <img src="resources/images/objects/tailwindcss.png" alt="Tailwind CSS"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Tailwind CSS</h6>
+                            <h6 class="mb-0">Tailwind CSS</h6>
                         </div>
                     </div>
-
 
                     <!-- Backend & Fullstack -->
-
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
-                            <img src="resources/images/objects/php.png" alt="php" class="img-fluid skill-icon mb-2">
-                            <h6>php</h6>
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
+                            <img src="resources/images/objects/php.png" alt="PHP" class="img-fluid skill-icon mb-2">
+                            <h6 class="mb-0">PHP</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/java (1).png" alt="Java"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Java</h6>
+                            <h6 class="mb-0">Java</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/python.png" alt="Python"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Python</h6>
+                            <h6 class="mb-0">Python</h6>
                         </div>
                     </div>
 
                     <!-- Database -->
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/mysql.png" alt="MySQL" class="img-fluid skill-icon mb-2">
-                            <h6>MySQL</h6>
+                            <h6 class="mb-0">MySQL</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/firebase.png" alt="Firebase"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Firebase</h6>
+                            <h6 class="mb-0">Firebase</h6>
                         </div>
                     </div>
 
                     <!-- Mobile & Hardware -->
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/Android.png" alt="Android"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Android</h6>
+                            <h6 class="mb-0">Android</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
-                            <img src="resources/images/objects/React-Logo.png" alt="React-Logo"
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
+                            <img src="resources/images/objects/React-Logo.png" alt="React Native"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>React Native</h6>
+                            <h6 class="mb-0">React Native</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/arduino.png" alt="Arduino"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>Arduino</h6>
+                            <h6 class="mb-0">Arduino</h6>
                         </div>
                     </div>
 
                     <div class="col-6 col-md-4 col-lg-2">
-                        <div class="skill-box p-3">
+                        <div class="skill-box p-3 h-100 d-flex flex-column justify-content-center align-items-center">
                             <img src="resources/images/objects/GitLab Logo .png" alt="GitLab"
                                 class="img-fluid skill-icon mb-2">
-                            <h6>GitLab</h6>
+                            <h6 class="mb-0">GitLab</h6>
                         </div>
                     </div>
 
                 </div>
+            </div>
         </div>
 
-      <!-- Projects Section -->
-            <div class="row intro-section mt-5" id="projects">
-                <div class="text-center mb-5" data-aos="fade-up">
-                    <h2 class="text-light fw-bold">My <span class="highlight">Completed Projects</span></h2>
-                    <p class="text-secondary d-flex justify-content-center align-items-center">A showcase of real-world client solutions and enterprise applications across Web and Desktop platforms.</p>
-                </div>
+        <!-- Projects Section -->
+        <div class="row intro-section mt-5" id="projects">
+            <div class="col-12 text-center mb-5" data-aos="fade-up">
+                <h2 class="text-light fw-bold">My <span class="highlight">Completed Projects</span></h2>
+                <p class="text-secondary text-center">A showcase of real-world client solutions and enterprise
+                    applications across Web and Desktop platforms.</p>
+            </div>
 
+            <div class="col-12">
                 <div class="row g-4">
 
-                 <!-- 1. HRM System (Real Client - In Progress) -->
+                    <!-- 1. HRM System (Real Client - In Progress) -->
                     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="100">
                         <div class="project-box p-4 h-100 d-flex flex-column text-center position-relative">
                             <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-3">
                                 <i class="fas fa-spinner fa-spin me-1"></i> In Progress
                             </span>
-                            <img src="resources/images/projects/hrm-system.png" class="img-fluid rounded mb-3" alt="HRM System" style="height: 180px; object-fit: cover;">
+                            <img src="resources/images/projects/hrm-system.png" class="img-fluid rounded mb-3 w-100"
+                                alt="HRM System" style="height: 180px; object-fit: cover;">
                             <h5 class="text-light fw-bold mb-2">HRM System (Client Project)</h5>
-                            <p class="text-secondary small mb-3 flex-grow-1">A custom Human Resource Management system currently under development for a real client to streamline employee records, attendance, and payroll.</p>
-                            
+                            <p class="text-secondary text-center small mb-3 flex-grow-1">A custom Human Resource
+                                Management
+                                system currently under development for a real client to streamline employee records,
+                                attendance, and payroll.</p>
+
                             <div class="mb-3 d-flex flex-wrap justify-content-center gap-1">
                                 <span class="badge bg-primary bg-opacity-25 text-primary">PHP</span>
                                 <span class="badge bg-success bg-opacity-25 text-success">MySQL</span>
                                 <span class="badge bg-info bg-opacity-25 text-info">Bootstrap</span>
                             </div>
-                            
+
                             <div class="d-flex justify-content-center mt-auto">
                                 <button class="btn btn-outline-warning btn-sm rounded-pill w-100" disabled>
                                     <i class="fas fa-code me-1"></i> Currently In Development
@@ -559,19 +643,27 @@
                     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
                         <div class="project-box p-4 h-100 d-flex flex-column text-center position-relative">
                             <span class="badge bg-success position-absolute top-0 end-0 m-3">Real Client</span>
-                            <img src="resources/images/projects/wedding-invite.png" class="img-fluid rounded mb-3" alt="Wedding Invitation" style="height: 180px; object-fit: cover;">
+                            <img src="resources/images/projects/wedding-invite.png" class="img-fluid rounded mb-3 w-100"
+                                alt="Wedding Invitation" style="height: 180px; object-fit: cover;">
                             <h5 class="text-light fw-bold mb-2">Digital Wedding Invitation</h5>
-                            <p class="text-secondary small mb-3 flex-grow-1">An interactive digital wedding invitation web app deployed on Vercel, featuring automated RSVP tracking via Google Apps Script and Sheets.</p>
-                            
+                            <p class="text-secondary text-center small mb-3 flex-grow-1">An interactive digital wedding
+                                invitation web app deployed on Vercel, featuring automated RSVP tracking via Google Apps
+                                Script and Sheets.</p>
+
                             <div class="mb-3 d-flex flex-wrap justify-content-center gap-1">
                                 <span class="badge bg-primary bg-opacity-25 text-primary">HTML/CSS</span>
                                 <span class="badge bg-warning bg-opacity-25 text-warning">JavaScript</span>
                                 <span class="badge bg-success bg-opacity-25 text-success">Apps Script</span>
                             </div>
-                            
+
                             <div class="d-flex justify-content-center gap-2 mt-auto">
-                                <a href="https://wedding-invitation-kiba.vercel.app/" target="_blank" class="btn btn-outline-info btn-sm rounded-pill w-50">View Live</a>
-                                <a href="https://github.com/kiba/wedding-invitation" target="_blank" class="btn btn-outline-light btn-sm rounded-pill w-50"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="https://wedding-invitation-kiba.vercel.app/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-info btn-sm rounded-pill w-50">View
+                                    Live</a>
+                                <a href="https://github.com/kiba/wedding-invitation" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-pill w-50">
+                                    <i class="fab fa-github me-1"></i> GitHub
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -579,19 +671,24 @@
                     <!-- 3. MediShop E-Commerce Application -->
                     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="300">
                         <div class="project-box p-4 h-100 d-flex flex-column text-center">
-                            <img src="resources/images/projects/medishop.png" class="img-fluid rounded mb-3" alt="MediShop E-Commerce" style="height: 180px; object-fit: cover;">
+                            <img src="resources/images/projects/medishop.png" class="img-fluid rounded mb-3 w-100"
+                                alt="MediShop E-Commerce" style="height: 180px; object-fit: cover;">
                             <h5 class="text-light fw-bold mb-2">MediShop E-Commerce App</h5>
-                            <p class="text-secondary small mb-3 flex-grow-1">A full-stack online pharmacy platform with product catalog management, shopping cart functionality, and secure order processing.</p>
-                            
+                            <p class="text-secondary text-center small mb-3 flex-grow-1">A full-stack online pharmacy
+                                platform with product catalog management, shopping cart functionality, and secure order
+                                processing.</p>
+
                             <div class="mb-3 d-flex flex-wrap justify-content-center gap-1">
                                 <span class="badge bg-info bg-opacity-25 text-info">PHP</span>
                                 <span class="badge bg-success bg-opacity-25 text-success">MySQL</span>
                                 <span class="badge bg-primary bg-opacity-25 text-primary">Bootstrap</span>
                             </div>
-                            
+
                             <div class="d-flex justify-content-center gap-2 mt-auto">
-                                <!-- <a href="YOUR_LIVE_OR_DEMO_LINK" target="_blank" class="btn btn-outline-info btn-sm rounded-pill w-50">View Demo</a> -->
-                                <a href="https://github.com/TashilaDilshanK/medishop-php.git" target="_blank" class="btn btn-outline-light btn-sm rounded-pill w-50"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="https://github.com/TashilaDilshanK/medishop-php.git" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-pill w-75">
+                                    <i class="fab fa-github me-1"></i> GitHub
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -599,39 +696,55 @@
                     <!-- 4. MSD Desktop Application (Java Swing) -->
                     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="400">
                         <div class="project-box p-4 h-100 d-flex flex-column text-center">
-                            <img src="resources/images/projects/msd-app.png" class="img-fluid rounded mb-3" alt="MSD Desktop App" style="height: 180px; object-fit: cover;">
+                            <img src="resources/images/projects/msd-app.png" class="img-fluid rounded mb-3 w-100"
+                                alt="MSD Desktop App" style="height: 180px; object-fit: cover;">
                             <h5 class="text-light fw-bold mb-2">Medical Supply Dept. System</h5>
-                            <p class="text-secondary small mb-3 flex-grow-1">A desktop management system built for the Medical Supply Department to handle inventory tracking, distribution, and reporting.</p>
-                            
+                            <p class="text-secondary text-center small mb-3 flex-grow-1">A desktop management system
+                                built
+                                for the Medical Supply Department to handle inventory tracking, distribution, and
+                                reporting.</p>
+
                             <div class="mb-3 d-flex flex-wrap justify-content-center gap-1">
                                 <span class="badge bg-danger bg-opacity-25 text-danger">Java Swing</span>
                                 <span class="badge bg-success bg-opacity-25 text-success">MySQL</span>
                                 <span class="badge bg-secondary bg-opacity-25 text-light">JasperReports</span>
                             </div>
-                            
+
                             <div class="d-flex justify-content-center gap-2 mt-auto">
-                                <!-- <a href="YOUR_VIDEO_LINK" target="_blank" class="btn btn-outline-info btn-sm rounded-pill w-50">Watch Demo</a> -->
-                                <a href="https://github.com/TashilaDilshanK/medical-supply-management-system-java.git" target="_blank" class="btn btn-outline-light btn-sm rounded-pill w-50"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="https://github.com/TashilaDilshanK/medical-supply-management-system-java.git"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-outline-light btn-sm rounded-pill w-75">
+                                    <i class="fab fa-github me-1"></i> GitHub
+                                </a>
                             </div>
                         </div>
                     </div>
 
-                 <!-- 5. 3D Digital Vesak Greeting Card -->
-                    <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="700">
+                    <!-- 5. 3D Digital Vesak Greeting Card -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="500">
                         <div class="project-box p-4 h-100 d-flex flex-column text-center">
-                            <img src="resources/images/projects/vesak-3d.png" class="img-fluid rounded mb-3" alt="3D Digital Vesak Card" style="height: 180px; object-fit: cover;">
+                            <img src="resources/images/projects/vesak-3d.png" class="img-fluid rounded mb-3 w-100"
+                                alt="3D Digital Vesak Card" style="height: 180px; object-fit: cover;">
                             <h5 class="text-light fw-bold mb-2">3D Digital Vesak Greeting Card</h5>
-                            <p class="text-secondary small mb-3 flex-grow-1">An interactive 3D Vesak lantern and greeting web application built with Three.js, featuring smooth animations and refined Sinhala typography.</p>
-                            
+                            <p class="text-secondary text-center small mb-3 flex-grow-1">An interactive 3D Vesak lantern
+                                and greeting web application built with Three.js, featuring smooth animations and
+                                refined
+                                Sinhala typography.</p>
+
                             <div class="mb-3 d-flex flex-wrap justify-content-center gap-1">
                                 <span class="badge bg-info bg-opacity-25 text-info">Three.js</span>
                                 <span class="badge bg-warning bg-opacity-25 text-warning">JavaScript</span>
                                 <span class="badge bg-primary bg-opacity-25 text-primary">HTML/CSS</span>
                             </div>
-                            
+
                             <div class="d-flex justify-content-center gap-2 mt-auto">
-                                <a href="https://tashiladilshank.github.io/digital-vesak/" target="_blank" class="btn btn-outline-info btn-sm rounded-pill w-50">View Live</a>
-                                <a href="https://github.com/TashilaDilshanK/digital-vesak.git" target="_blank" class="btn btn-outline-light btn-sm rounded-pill w-50"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="https://tashiladilshank.github.io/digital-vesak/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-info btn-sm rounded-pill w-50">View
+                                    Live</a>
+                                <a href="https://github.com/TashilaDilshanK/digital-vesak.git" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-pill w-50">
+                                    <i class="fab fa-github me-1"></i> GitHub
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -639,97 +752,110 @@
                     <!-- 6. Student Portal -->
                     <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="600">
                         <div class="project-box p-4 h-100 d-flex flex-column text-center">
-                            <img src="resources/images/projects/student-portal.png" class="img-fluid rounded mb-3" alt="Student Portal" style="height: 180px; object-fit: cover;">
+                            <img src="resources/images/projects/student-portal.png" class="img-fluid rounded mb-3 w-100"
+                                alt="Student Portal" style="height: 180px; object-fit: cover;">
                             <h5 class="text-light fw-bold mb-2">Student Management Portal</h5>
-                            <p class="text-secondary small mb-3 flex-grow-1">A role-based academic portal supporting Admin, Teacher, and Student dashboards for assignments, grades, and announcements.</p>
-                            
+                            <p class="text-secondary text-center small mb-3 flex-grow-1">A role-based academic portal
+                                supporting Admin, Teacher, and Student dashboards for assignments, grades, and
+                                announcements.</p>
+
                             <div class="mb-3 d-flex flex-wrap justify-content-center gap-1">
                                 <span class="badge bg-info bg-opacity-25 text-info">PHP</span>
                                 <span class="badge bg-success bg-opacity-25 text-success">MySQL</span>
                                 <span class="badge bg-primary bg-opacity-25 text-primary">Bootstrap</span>
                             </div>
-                            
+
                             <div class="d-flex justify-content-center gap-2 mt-auto">
-                                <!-- <a href="YOUR_LIVE_OR_DEMO_LINK" target="_blank" class="btn btn-outline-info btn-sm rounded-pill w-50">View Demo</a> -->
-                                <a href="https://github.com/TashilaDilshanK/osms-php-mysql.git" target="_blank" class="btn btn-outline-light btn-sm rounded-pill w-50"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="https://github.com/TashilaDilshanK/osms-php-mysql.git" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-pill w-75">
+                                    <i class="fab fa-github me-1"></i> GitHub
+                                </a>
                             </div>
                         </div>
                     </div>
 
                 </div>
             </div>
+        </div>
 
-      <!-- Contact Section -->
         <!-- Contact Section -->
-        <div class="row intro-section mt-5" data-aos="fade-up" id="contact">
-            <div class="text-center mb-4">
+        <div class="row intro-section mt-5 justify-content-center" data-aos="fade-up" id="contact">
+            <div class="col-12 text-center mb-4">
                 <h2 class="text-light fw-bold">Contact <span class="highlight">Me</span></h2>
-                <p class="text-secondary d-flex justify-content-center align-items-center">Feel free to reach out for collaborations or inquiries.</p>
+                <p class="text-secondary text-center">Feel free to reach out for collaborations or inquiries.</p>
             </div>
-            <div class="row justify-content-center">
-                <div class="col-12 col-md-8 col-lg-6">
-                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form p-4 rounded">
-                        
-                         <input type="hidden" name="access_key" value="1d8a9054-dd5c-45c3-8d83-56b43e9f8459">
+            <div class="col-12 col-md-8 col-lg-6">
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST"
+                    class="contact-form p-4 rounded">
 
-                        <div class="mb-3">
-                            <label class="text-light mb-1">Your Name</label>
-                            <input type="text" class="form-control" name="name" placeholder="Enter your name" required>
-                        </div>
-                        <div class="mb-3">
-                            <label class="text-light mb-1">Your Email</label>
-                            <input type="email" class="form-control" name="email" placeholder="Enter your email" required>
-                        </div>
-                        <div class="mb-3">
-                            <label class="text-light mb-1">Message</label>
-                            <textarea class="form-control" name="message" rows="5" placeholder="Type your message" required></textarea>
-                        </div>
-                        
-                        <button type="submit" id="submitBtn" class="btn btn-outline-info learn-btn w-100 mt-3">Send Message</button>
+                    <input type="hidden" name="access_key" value="1d8a9054-dd5c-45c3-8d83-56b43e9f8459">
 
-                        <!-- Custom Message Box -->
-                        <div id="formResult" class="mt-3 text-center d-none"></div>
-                    </form>
-                </div>
+                    <div class="mb-3">
+                        <label class="text-light mb-1">Your Name</label>
+                        <input type="text" class="form-control" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="text-light mb-1">Your Email</label>
+                        <input type="email" class="form-control" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="text-light mb-1">Message</label>
+                        <textarea class="form-control" name="message" rows="5" placeholder="Type your message"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="btn btn-outline-info learn-btn w-100 mt-3">Send
+                        Message</button>
+
+                    <!-- Custom Message Box -->
+                    <div id="formResult" class="mt-3 text-center d-none"></div>
+                </form>
             </div>
         </div>
-       <!-- ================= FOOTER ================= -->
-            <div class="row d-flex justify-content-center">
-                <div class="col-12 col-lg-8">
-                    <footer class="footer-section mt-5 py-4">
-                        <div class="container text-center">
 
-                            <!-- Social Icons -->
-                            <div class="social-icons d-flex justify-content-center flex-wrap gap-3 gap-md-5 mb-3">
+        <!-- ================= FOOTER ================= -->
+        <div class="row d-flex justify-content-center">
+            <div class="col-12 col-lg-8">
+                <footer class="footer-section mt-5 py-4">
+                    <div class="container text-center">
 
-                                <a href="https://www.linkedin.com/in/tashila-dilshan-kumara-a2557025b?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="icon glow"><img src="resources/icons/linkedin.png"
-                                        alt="LinkedIn"></a>
-                                <a href="https://www.facebook.com/share/16SZx5AT9HK/" class="icon glow"><img src="resources/icons/facebook.png"
-                                        alt="Facebook"></a>
-                                <a href="https://www.instagram.com/tashila__dilshan?rpxt=dHZrdHc0dnQ2emJ6" class="icon glow"><img src="resources/icons/instagram.png"
-                                        alt="Instagram"></a>
-                                <a href="https://www.tiktok.com/@t_dil_k?_r=1&_t=ZS-9BNRGos3CAG" class="icon glow"><img src="resources/icons/tiktok.png" alt="TikTok"></a>
-                                <a href="https://twitter.com/TashilaDilshan" class="icon glow"><img src="resources/icons/twitter.png" alt="Twitter"></a>
-                                <a href="https://www.threads.com/@tashila__dilshan" class="icon glow"><img src="resources/icons/threads.png" alt="Threads"></a>
-                                <a href="https://github.com/TashilaDilshanK" class="icon glow"><img src="resources/icons/github.png" alt="GitHub"></a>
-
-                            </div>
-
-                            <!-- Horizontal Line -->
-                            <div class="footer-line"></div>
-
-                            <!-- Copyright -->
-                            <p class="copy-text mt-2">All Copyright © 2026 by
-                                <strong>Tashila Dilshan Kumara</strong>
-                            </p>
-
+                        <!-- Social Icons -->
+                        <div class="social-icons d-flex justify-content-center flex-wrap gap-3 gap-md-5 mb-3">
+                            <a href="https://www.linkedin.com/in/tashila-dilshan-kumara-a2557025b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                target="_blank" rel="noopener noreferrer" class="icon glow"><img
+                                    src="resources/icons/linkedin.png" alt="LinkedIn"></a>
+                            <a href="https://www.facebook.com/share/16SZx5AT9HK/" target="_blank"
+                                rel="noopener noreferrer" class="icon glow"><img src="resources/icons/facebook.png"
+                                    alt="Facebook"></a>
+                            <a href="https://www.instagram.com/tashila__dilshan?rpxt=dHZrdHc0dnQ2emJ6" target="_blank"
+                                rel="noopener noreferrer" class="icon glow"><img src="resources/icons/instagram.png"
+                                    alt="Instagram"></a>
+                            <a href="https://www.tiktok.com/@t_dil_k?_r=1&_t=ZS-9BNRGos3CAG" target="_blank"
+                                rel="noopener noreferrer" class="icon glow"><img src="resources/icons/tiktok.png"
+                                    alt="TikTok"></a>
+                            <a href="https://twitter.com/TashilaDilshan" target="_blank" rel="noopener noreferrer"
+                                class="icon glow"><img src="resources/icons/twitter.png" alt="Twitter"></a>
+                            <a href="https://www.threads.com/@tashila__dilshan" target="_blank"
+                                rel="noopener noreferrer" class="icon glow"><img src="resources/icons/threads.png"
+                                    alt="Threads"></a>
+                            <a href="https://github.com/TashilaDilshanK" target="_blank" rel="noopener noreferrer"
+                                class="icon glow"><img src="resources/icons/github.png" alt="GitHub"></a>
                         </div>
-                    </footer>
-                </div>
+
+                        <!-- Horizontal Line -->
+                        <div class="footer-line"></div>
+
+                        <!-- Copyright -->
+                        <p class="copy-text mt-2 text-center">All Copyright © 2026 by
+                            <strong>Tashila Dilshan Kumara</strong>
+                        </p>
+
+                    </div>
+                </footer>
             </div>
-
-
         </div>
+
+    </div>
 
     <!-- Background Particle Animation -->
     <script>
@@ -783,15 +909,16 @@
 
     <script src="script.js"></script>
 
-    <!-- AOS JS and Custom JS -->
+    <!-- AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({
-            duration: 1000, 
-            once: true 
+            duration: 1000,
+            once: true
         });
     </script>
-    
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
