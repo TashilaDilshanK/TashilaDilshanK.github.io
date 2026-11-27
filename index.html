@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tashila Dilshan | Portfolio</title>
-
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="resources/images/profiles/Untitled design.png">
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
@@ -22,12 +23,66 @@
 <body>
     <canvas id="bgCanvas"></canvas>
 
+    <div id="devPreloader" class="dev-preloader">
+        <div class="dev-panel dev-panel-left"></div>
+        <div class="dev-panel dev-panel-right"></div>
+
+        <div class="dev-preloader-ui">
+            <div class="dev-top-row">
+                <div class="dev-terminal">
+                    <div class="dev-term-header">
+                        <span class="term-dot"></span>
+                        <span class="term-title">guest@tashila.dev — tty1 // ssh_session</span>
+                    </div>
+                    <div id="devTerminalBody" class="dev-term-body"></div>
+                    <span id="devCursor" class="dev-cursor">█</span>
+                </div>
+
+                <button id="devSkipBtn" class="dev-skip-btn" type="button">[ SKIP ]</button>
+            </div>
+
+            <div class="dev-bottom-row">
+                <div class="dev-tags">
+                    <span>NODE: LK-CMB-01</span>
+                    <span>ENC: AES-256-GCM</span>
+                    <span>MODE: FULL-STACK &amp; AI</span>
+                </div>
+                <div class="dev-counter">
+                    <span id="devPercent">00</span><span class="dev-percent-sign">%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="mouseSpotlight" class="mouse-spotlight"></div>
+
+    <!-- Offcanvas Sidebar -->
+    <div class="offcanvas offcanvas-start glass-offcanvas text-light" tabindex="-1" id="offcanvasMenu"
+        aria-labelledby="offcanvasMenuLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title" id="offcanvasMenuLabel">Menu</h5>
+            <button type="button" class="btn-close btn-close-white text-reset" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <nav class="nav flex-column gap-2">
+                <a class="nav-link fw-bold text-light" href="#home">Home</a>
+                <a class="nav-link fw-bold text-light" href="#about">About Me</a>
+                <a class="nav-link fw-bold text-light" href="#journey">Journey</a>
+                <a class="nav-link fw-bold text-light" href="#skills">Skills</a>
+                <a class="nav-link fw-bold text-light" href="#projects">Projects</a>
+                <a class="nav-link fw-bold text-light" href="#contact">Contact</a>
+            </nav>
+        </div>
+    </div>
+
     <div class="content container mt-4">
         <!-- Navbar -->
-        <div class="searchBar d-flex align-items-center px-4" data-aos="fade-down">
+        <div class="searchBar d-flex align-items-center px-4">
             <!-- Profile Image -->
             <div class="profile-container d-flex align-items-center">
-                <img src="resources/images/profiles/Untitled design.png" alt="Profile" class="profile-img">
+                <img id="headerProfileImg" src="resources/images/profiles/Untitled design.png" alt="Profile"
+                    class="profile-img">
             </div>
 
             <!-- Desktop Nav Links -->
@@ -50,31 +105,11 @@
                 data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
                 <i class="fas fa-bars"></i>
             </button>
-
-            <!-- Offcanvas Sidebar -->
-            <div class="offcanvas offcanvas-start bg-dark text-light" tabindex="-1" id="offcanvasMenu"
-                aria-labelledby="offcanvasMenuLabel">
-                <div class="offcanvas-header border-bottom border-secondary">
-                    <h5 class="offcanvas-title" id="offcanvasMenuLabel">Menu</h5>
-                    <button type="button" class="btn-close btn-close-white text-reset" data-bs-dismiss="offcanvas"
-                        aria-label="Close"></button>
-                </div>
-                <div class="offcanvas-body">
-                    <nav class="nav flex-column gap-2">
-                        <a class="nav-link fw-bold text-light" href="#home">Home</a>
-                        <a class="nav-link fw-bold text-light" href="#about">About Me</a>
-                        <a class="nav-link fw-bold text-light" href="#journey">Journey</a>
-                        <a class="nav-link fw-bold text-light" href="#skills">Skills</a>
-                        <a class="nav-link fw-bold text-light" href="#projects">Projects</a>
-                        <a class="nav-link fw-bold text-light" href="#contact">Contact</a>
-                    </nav>
-                </div>
-            </div>
         </div>
 
         <!-- Intro Section -->
-        <div class="row align-items-center intro-section mt-5" id="home">
-            <div class="col-12 col-lg-8 text-start text-light px-4 ps-lg-5 pt-5 pt-lg-0" data-aos="fade-right">
+        <div class="row align-items-center intro-section mt-3 mt-lg-5" id="home">
+            <div class="col-12 col-lg-8 text-start text-light px-4 ps-lg-5 pt-2 pt-lg-0" data-aos="fade-right">
                 <h1 class="intro-heading mb-3">Hello,</h1>
                 <h2 class="intro-text mb-3">
                     I am <span class="highlight">Tashila Dilshan Kumara</span>
@@ -162,50 +197,23 @@
                     <h2 class="fw-bold topic">About <span class="highlight">Me</span></h2>
                 </div>
                 <div class="col-12 mt-4">
-                    <h1>I AM TASHILA DILSHAN KUMARA — <span class="titel">Full Stack Software Engineer &amp;
-                            Lecturer</span></h1>
+                    <h1>I’m Tashila Dilshan Kumara</h1>
+                    <h2><span class="titel">Full-Stack Software Engineer &amp; Lecturer</span></h2>
                 </div>
                 <div class="col-lg-12 mt-4">
                     <p class="mt-4 text-start">
-                        Hello! I’m <strong>Tashila Dilshan</strong>, a Software Engineering graduate,
-                        <strong>Lecturer in Software Engineering</strong> at Java Institute for Advanced Technology, and
-                        <strong>Freelance Full-Stack Developer</strong> driven by creativity and innovation.
-                        I specialize in developing user-friendly, scalable digital solutions across web, mobile, and
-                        desktop platforms using <strong>PHP, Java, JavaScript, MySQL, and React</strong>, while
-                        mentoring
-                        students in core software engineering principles.
+                        I am a <strong>B.Eng (Hons) Software Engineering</strong> graduate combining hands-on industry
+                        development with academic leadership. Alongside lecturing in Software Engineering at the
+                        <strong>Java Institute for Advanced Technology</strong>, I build production-ready web, mobile,
+                        and desktop systems for real-world clients using <strong>Java, PHP, JavaScript, React, React
+                            Native,
+                            and MySQL</strong>. My focus is on writing clean, maintainable code and turning complex
+                        business
+                        requirements into reliable software.
                     </p>
 
                     <!-- Learn More Button -->
                     <button class="btn btn-outline-info mt-2" onclick="openModal()">Learn More</button>
-
-                    <!-- Learn More Modal -->
-                    <div id="learnMoreModal" class="modal-overlay">
-                        <div class="modal-box text-start">
-                            <span class="close-btn" onclick="closeModal()">&times;</span>
-
-                            <h2>More About Me</h2>
-
-                            <p class="mt-4 text-start">
-                                Hello! I’m <strong>Tashila Dilshan</strong>, a B.Eng (Hons) Software Engineering
-                                graduate
-                                working as a <strong>Lecturer in Software Engineering</strong> at Java Institute for
-                                Advanced Technology and operating as a <strong>Freelance Full-Stack Software
-                                    Engineer</strong>.
-                            </p>
-                            <p class="text-start">
-                                As a lecturer, I teach Web Programming, Object-Oriented Programming (Java), Database
-                                Management Systems, Android Development, and Software Engineering, while evaluating
-                                student software projects and conducting viva and practical examinations.
-                            </p>
-                            <p class="text-start">
-                                In my freelance development work, I build real-world web, mobile, and desktop systems
-                                using <strong>PHP, Java, JavaScript, React, MySQL, and Firebase</strong>. I’m passionate
-                                about clean architecture, UI/UX design, continuous learning, and creating impactful
-                                software.
-                            </p>
-                        </div>
-                    </div>
 
                     <!-- Stats -->
                     <div class="row text-center mt-5 g-3 justify-content-center align-items-stretch order-3"
@@ -251,7 +259,6 @@
                 <div class="position-absolute top-0 bottom-0 start-50 translate-middle-x d-none d-md-block"
                     style="width: 2px; background: linear-gradient(to bottom, #00e1ff, transparent); z-index: 1;"></div>
 
-                <!-- 1. Experience: Lecturer (LEFT) -->
                 <!-- 1. Experience: Lecturer (LEFT) -->
                 <div class="row align-items-center mb-4">
                     <div class="col-12 col-md-5 mb-3 mb-md-0" data-aos="fade-right">
@@ -856,6 +863,52 @@
         </div>
 
     </div>
+
+    <!-- Learn More Modal -->
+    <div id="learnMoreModal" class="modal-overlay">
+        <div class="modal-box text-start" id="learnMoreBox" tabindex="-1">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+
+            <h2>More About Me</h2>
+
+            <p class="mt-4 text-start">
+                I’m <strong>Tashila Dilshan Kumara</strong>, a <strong>Full-Stack Software Engineer</strong> and
+                <strong>Lecturer in Software Engineering</strong> with a B.Eng (Hons) degree from IIC University
+                of Technology. I bridge the gap between strong computer science fundamentals and practical,
+                real-world software delivery.
+            </p>
+
+            <p class="text-start">
+                <strong>Software Engineering &amp; Freelance Delivery:</strong> I design and develop end-to-end
+                applications across web, mobile, and desktop platforms — including custom HRM systems, e-commerce
+                platforms, inventory management systems, and interactive web applications. My core stack spans
+                <strong>Java (Swing/JavaFX), PHP, JavaScript, React, React Native, Android, MySQL, and
+                    Firebase</strong>,
+                with an emphasis on clean architecture, responsive UI/UX, and reliable backend logic.
+            </p>
+
+            <p class="text-start">
+                <strong>Lecturing &amp; Mentorship:</strong> Since July 2024, I have been lecturing at the
+                <strong>Java Institute for Advanced Technology</strong> across core modules including Software
+                Engineering, OOP, Web Programming, DBMS, Android, React Native, OOSAD, Project Management, and SQA.
+                Beyond teaching, I mentor student engineering teams, supervise research assignments, and conduct
+                theory, practical, and viva examinations.
+            </p>
+
+            <p class="text-start mb-0">
+                Whether I’m collaborating with a client on a custom system or joining an engineering team, I bring
+                structured problem-solving, clear communication, and a commitment to building software that lasts.
+            </p>
+        </div>
+    </div>
+
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Back to top">
+        <svg class="progress-ring" width="52" height="52">
+            <circle class="progress-ring-bg" cx="26" cy="26" r="23"></circle>
+            <circle id="scrollProgressCircle" class="progress-ring-fill" cx="26" cy="26" r="23"></circle>
+        </svg>
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
     <!-- Background Particle Animation -->
     <script>
